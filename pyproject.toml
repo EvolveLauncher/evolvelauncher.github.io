@@ -1,0 +1,12 @@
+[project]
+name = "evolve-launcher-github-io"
+version = "0.1.0"
+description = "Evolve Launcher Documentation"
+authors = [
+    { name = "CMDR-WDX", email = "83889860+CMDR-WDX@users.noreply.github.com" },
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = ["typos>=1.49.0", "zensical>=0.0.57"]
