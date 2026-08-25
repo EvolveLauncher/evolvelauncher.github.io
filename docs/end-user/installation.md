@@ -2,4 +2,4 @@
 
     Evolve Launcher is still being developed and there is no production build ready yet. If you wish to give it a try regardless, you will have to build from source.
 
-    To do so, please take a look at the [building from source instructions](/internal/build-from-source).
+    To do so, please take a look at the [building from source instructions](../internal/build-from-source.md).
